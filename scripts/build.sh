@@ -5,6 +5,9 @@ root="$(cd "$(dirname "$0")/.." && pwd)"
 app_name="FastInternetSummary.app"
 derived="${DERIVED_DATA_PATH:-$root/build}"
 built="$derived/Build/Products/Release/$app_name"
+mkdir -p "$derived"
+# Keep local xcodebuild products out of Spotlight (they are not the installed app).
+touch "$derived/.metadata_never_index"
 
 if ! command -v xcodebuild >/dev/null 2>&1; then
   echo "xcodebuild not found. Install Xcode from the App Store, open it once, then run this again." >&2
