@@ -6,7 +6,7 @@ set -euo pipefail
 
 url="https://install.speedtest.net/app/cli/ookla-speedtest-1.2.0-macosx-universal.tgz"
 expected_sha256="c9f8192149ebc88f8699998cecab1ce144144045907ece6f53cf50877f4de66f"
-support_bin="$HOME/Library/Application Support/com.danielku.FastInternetSummary/bin/speedtest"
+support_bin="$HOME/Library/Application Support/com.danielku.Speedifi/bin/speedtest"
 
 is_official_cli() {
   local bin="$1"
@@ -45,7 +45,7 @@ install_from_ookla() {
   local dest_dir work archive actual
   dest_dir="$(dirname "$support_bin")"
   mkdir -p "$dest_dir"
-  work="$(mktemp -d "${TMPDIR:-/tmp}/fis-speedtest.XXXXXX")"
+  work="$(mktemp -d "${TMPDIR:-/tmp}/speedifi-speedtest.XXXXXX")"
   archive="$work/speedtest.tgz"
 
   curl -fsSL --retry 3 "$url" -o "$archive" || { rm -rf "$work"; return 1; }

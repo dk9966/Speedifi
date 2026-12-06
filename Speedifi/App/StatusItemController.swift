@@ -15,7 +15,7 @@ final class StatusItemController: NSObject {
 
         quitMenu = NSMenu()
         quitMenu.addItem(
-            NSMenuItem(title: "Quit Fast Internet Summary", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
+            NSMenuItem(title: "Quit Speedifi", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
         )
 
         super.init()
@@ -26,7 +26,7 @@ final class StatusItemController: NSObject {
         button.target = self
         button.action = #selector(handleClick)
         button.sendAction(on: [.leftMouseUp, .rightMouseUp])
-        button.toolTip = "Fast Internet Summary"
+        button.toolTip = "Speedifi"
         panel.attach(button: button)
         refresh()
         observe()
@@ -90,7 +90,7 @@ final class StatusItemController: NSObject {
     }
 
     private static func makeImage(named symbol: String) -> NSImage? {
-        let image = NSImage(systemSymbolName: symbol, accessibilityDescription: "Fast Internet Summary")
+        let image = NSImage(systemSymbolName: symbol, accessibilityDescription: "Speedifi")
         image?.isTemplate = true
         return image
     }

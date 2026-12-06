@@ -53,7 +53,7 @@ struct PanelView: View {
 
     private var header: some View {
         HStack(spacing: 8) {
-            Text("Fast Internet Summary")
+            Text("Speedifi")
                 .font(.system(size: 15, weight: .semibold, design: .rounded))
             Button {
                 state.isShowingSettings = true

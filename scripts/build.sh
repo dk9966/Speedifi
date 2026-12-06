@@ -2,7 +2,7 @@
 set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
-app_name="FastInternetSummary.app"
+app_name="Speedifi.app"
 derived="${DERIVED_DATA_PATH:-$root/build}"
 built="$derived/Build/Products/Release/$app_name"
 mkdir -p "$derived"
@@ -14,10 +14,10 @@ if ! command -v xcodebuild >/dev/null 2>&1; then
   exit 1
 fi
 
-echo "Building Fast Internet Summary (Release)..."
+echo "Building Speedifi (Release)..."
 xcodebuild \
-  -project "$root/FastInternetSummary.xcodeproj" \
-  -scheme FastInternetSummary \
+  -project "$root/Speedifi.xcodeproj" \
+  -scheme Speedifi \
   -configuration Release \
   -destination 'platform=macOS' \
   -derivedDataPath "$derived" \

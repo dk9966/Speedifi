@@ -27,7 +27,7 @@ enum OoklaCLI {
 
     private static var supportBinary: URL {
         FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
-            .appendingPathComponent("com.danielku.FastInternetSummary", isDirectory: true)
+            .appendingPathComponent("com.danielku.Speedifi", isDirectory: true)
             .appendingPathComponent("bin", isDirectory: true)
             .appendingPathComponent("speedtest")
     }
@@ -88,7 +88,7 @@ enum OoklaCLI {
         }
 
         let work = FileManager.default.temporaryDirectory
-            .appendingPathComponent("fis-speedtest-\(UUID().uuidString)", isDirectory: true)
+            .appendingPathComponent("speedifi-speedtest-\(UUID().uuidString)", isDirectory: true)
         try FileManager.default.createDirectory(at: work, withIntermediateDirectories: true)
         defer { try? FileManager.default.removeItem(at: work) }
 

@@ -2,12 +2,12 @@
 set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
-app_name="FastInternetSummary.app"
+app_name="Speedifi.app"
 built="$root/build/Build/Products/Release/$app_name"
 dist="${DIST_DIR:-$root/dist}"
-volume_name="Fast Internet Summary"
-dmg_path="$dist/FastInternetSummary.dmg"
-iconset_dir="$root/FastInternetSummary/Assets.xcassets/AppIcon.appiconset"
+volume_name="Speedifi"
+dmg_path="$dist/Speedifi.dmg"
+iconset_dir="$root/Speedifi/Assets.xcassets/AppIcon.appiconset"
 
 window_w=600
 window_h=400
@@ -19,7 +19,7 @@ apps_y=190
 
 bash "$root/scripts/build.sh"
 
-work="$(mktemp -d "${TMPDIR:-/tmp}/fis-dmg.XXXXXX")"
+work="$(mktemp -d "${TMPDIR:-/tmp}/speedifi-dmg.XXXXXX")"
 stage="$work/stage"
 rw_dmg="$work/rw.dmg"
 mount_point=""

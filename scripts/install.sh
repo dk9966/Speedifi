@@ -2,7 +2,7 @@
 set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
-app_name="FastInternetSummary.app"
+app_name="Speedifi.app"
 built="$root/build/Build/Products/Release/$app_name"
 
 bash "$root/scripts/build.sh"
@@ -14,15 +14,15 @@ if [[ ! -d "$dest_dir" || ! -w "$dest_dir" ]]; then
 fi
 dest="$dest_dir/$app_name"
 
-if pgrep -x FastInternetSummary >/dev/null 2>&1; then
-  osascript -e 'tell application "Fast Internet Summary" to quit' >/dev/null 2>&1 || true
+if pgrep -x Speedifi >/dev/null 2>&1; then
+  osascript -e 'tell application "Speedifi" to quit' >/dev/null 2>&1 || true
   sleep 0.4
-  if pgrep -x FastInternetSummary >/dev/null 2>&1; then
-    pkill -x FastInternetSummary || true
+  if pgrep -x Speedifi >/dev/null 2>&1; then
+    pkill -x Speedifi || true
     sleep 0.3
   fi
-  if pgrep -x FastInternetSummary >/dev/null 2>&1; then
-    pkill -9 -x FastInternetSummary || true
+  if pgrep -x Speedifi >/dev/null 2>&1; then
+    pkill -9 -x Speedifi || true
     sleep 0.2
   fi
 fi

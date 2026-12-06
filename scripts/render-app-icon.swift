@@ -10,7 +10,7 @@ let sizes = [16, 32, 64, 128, 256, 512, 1024]
 
 let root = URL(fileURLWithPath: #file).deletingLastPathComponent().deletingLastPathComponent()
 let sourceURL = root.appendingPathComponent("docs/app-icon.png")
-let outDir = root.appendingPathComponent("FastInternetSummary/Assets.xcassets/AppIcon.appiconset")
+let outDir = root.appendingPathComponent("Speedifi/Assets.xcassets/AppIcon.appiconset")
 
 func loadPNG(_ url: URL) -> CGImage {
     guard let src = CGImageSourceCreateWithURL(url as CFURL, nil),

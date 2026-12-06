@@ -1,8 +1,8 @@
-# Fast Internet Summary <img src="docs/menubar-icon.svg" alt="" width="28" height="28" valign="middle">
+# Speedifi <img src="docs/menubar-icon.svg" alt="" width="28" height="28" valign="middle">
 
 A native macOS menu-bar app for the three questions you actually ask about a connection: what am I on, is it doing anything right now, and how fast can it go?
 
-<img src="docs/demo.gif" width="340" alt="Press Option-Command-Period to open Fast Internet Summary and run a speed test">
+<img src="docs/demo.gif" width="340" alt="Press Option-Command-Period to open Speedifi and run a speed test">
 
 No Dock icon. Click the plug/antenna, or press **⌥⌘.**, and a compact panel drops down on the display the mouse is on. Close it with the X or **Escape**.
 
@@ -11,12 +11,12 @@ No Dock icon. Click the plug/antenna, or press **⌥⌘.**, and a compact panel 
 macOS 15 or later.
 
 <p>
-  <a href="https://github.com/dk9966/FastInternetSummary/releases/latest/download/FastInternetSummary.dmg">
+  <a href="https://github.com/dk9966/Speedifi/releases/latest/download/Speedifi.dmg">
     <img src="docs/download-mac.svg" alt="Download for Mac" width="196" height="40">
   </a>
 </p>
 
-Open the disk image and drag **Fast Internet Summary** onto **Applications**. Open it from Applications or Spotlight. Look for the plug/antenna in the menu bar. The first launch installs Ookla’s Speedtest CLI if this Mac does not already have it.
+Open the disk image and drag **Speedifi** onto **Applications**. Open it from Applications or Spotlight. Look for the plug/antenna in the menu bar. The first launch installs Ookla’s Speedtest CLI if this Mac does not already have it.
 
 The first time, macOS may say it cannot verify the developer. Close that window, Control-click the app, choose **Open**, then **Open** again. If it still blocks, System Settings → Privacy & Security → **Open Anyway**.
 
@@ -25,8 +25,8 @@ The first time, macOS may say it cannot verify the developer. Close that window,
 Xcode from the App Store (open it once to accept the license). No Homebrew, accounts, or Swift packages. Speed tests use macOS’s `networkQuality` by default. `scripts/install.sh` also installs Ookla’s CLI if it is missing, so you can switch in Settings.
 
 ```bash
-git clone https://github.com/dk9966/FastInternetSummary.git
-cd FastInternetSummary
+git clone https://github.com/dk9966/Speedifi.git
+cd Speedifi
 bash scripts/install.sh
 ```
 
@@ -34,20 +34,20 @@ Builds a Release app, copies it to `/Applications` (or `~/Applications` if neede
 
 ```bash
 PREFIX="$HOME/Applications" bash scripts/install.sh   # install elsewhere
-bash scripts/package-dmg.sh                            # dist/FastInternetSummary.dmg
-open FastInternetSummary.xcodeproj                     # work on the code
+bash scripts/package-dmg.sh                            # dist/Speedifi.dmg
+open Speedifi.xcodeproj                                # work on the code
 ```
 
-Select the **FastInternetSummary** scheme and run (⌘R).
+Select the **Speedifi** scheme and run (⌘R).
 
 ## Uninstall
 
-Quit from Settings, or Control-/right-click the menu-bar icon. Turn off Launch at Login first if it is on (in the app, or System Settings → General → Login Items). Drag **Fast Internet Summary** from Applications to the Trash.
+Quit from Settings, or Control-/right-click the menu-bar icon. Turn off Launch at Login first if it is on (in the app, or System Settings → General → Login Items). Drag **Speedifi** from Applications to the Trash.
 
 ```bash
-rm -rf /Applications/FastInternetSummary.app ~/Applications/FastInternetSummary.app
-rm -rf "$HOME/Library/Application Support/com.danielku.FastInternetSummary"
-defaults delete com.danielku.FastInternetSummary   # optional; settings are local
+rm -rf /Applications/Speedifi.app ~/Applications/Speedifi.app
+rm -rf "$HOME/Library/Application Support/com.danielku.Speedifi"
+defaults delete com.danielku.Speedifi  # optional; settings are local
 ```
 
 ## What it shows

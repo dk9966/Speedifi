@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "AA00000000000000000060"
-               BuildableName = "FastInternetSummary.app"
-               BlueprintName = "FastInternetSummary"
-               ReferencedContainer = "container:FastInternetSummary.xcodeproj">
+               BuildableName = "Speedifi.app"
+               BlueprintName = "Speedifi"
+               ReferencedContainer = "container:Speedifi.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -44,9 +44,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "AA00000000000000000060"
-            BuildableName = "FastInternetSummary.app"
-            BlueprintName = "FastInternetSummary"
-            ReferencedContainer = "container:FastInternetSummary.xcodeproj">
+            BuildableName = "Speedifi.app"
+            BlueprintName = "Speedifi"
+            ReferencedContainer = "container:Speedifi.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -61,9 +61,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "AA00000000000000000060"
-            BuildableName = "FastInternetSummary.app"
-            BlueprintName = "FastInternetSummary"
-            ReferencedContainer = "container:FastInternetSummary.xcodeproj">
+            BuildableName = "Speedifi.app"
+            BlueprintName = "Speedifi"
+            ReferencedContainer = "container:Speedifi.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

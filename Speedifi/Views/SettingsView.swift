@@ -14,7 +14,7 @@ struct SettingsView: View {
             speedTest
             shortcut
             if LoginItemService.needsApproval {
-                Text("Allow Fast Internet Summary in System Settings → General → Login Items.")
+                Text("Allow Speedifi in System Settings → General → Login Items.")
                     .font(.system(size: 11))
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
@@ -27,7 +27,7 @@ struct SettingsView: View {
             Button {
                 NSApp.terminate(nil)
             } label: {
-                Text("Quit Fast Internet Summary")
+                Text("Quit Speedifi")
                     .font(.system(size: 13, weight: .semibold))
                     .frame(maxWidth: .infinity)
             }
